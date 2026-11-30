@@ -4,7 +4,7 @@
 
 一群各管一摊的 agent（采集数据、技术面、基本面、消息面、期权定价……）把结果交到同一个数据库，
 由加权 agent 汇总、判断 agent 拍板，网站（Dashboard）展示；后台有总管调度、迭代 agent 持续改进、学者 agent 积累知识。
-整体设计见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+投资理念和系统方向见 [docs/PHILOSOPHY.md](docs/PHILOSOPHY.md)，整体设计见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
 > 只做研究和分析，不构成投资建议。目前只给出数据和分析，不会自动下单。
 
